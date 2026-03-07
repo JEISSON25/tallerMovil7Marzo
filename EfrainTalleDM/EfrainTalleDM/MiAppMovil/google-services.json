@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831009624693",
+    "project_id": "taller1efraindm",
+    "storage_bucket": "taller1efraindm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831009624693:android:641c1734127c1b2d211e3c",
+        "android_client_info": {
+          "package_name": "com.efrain.tallerdm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAizd_6qWT3AgLpLJTy6QREPYWtcnH2goE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
