@@ -1,47 +1,18 @@
-import React from 'react';
-import { useState } from 'react'
-import { View, Text, TextInput, Button, StyleSheet }
-  from 'react-native';
-const LoginScreen = () => {
-  const [login, setLogin] = useState({
-    email: '',
-    password: ''
-  });
+import React from "react";
+import { NavigationContainer } from "@react-navigation/native";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import Login from "./screens/Login";
+import Register from "./screens/Register";
 
-  const handleChange = (name, value) => {
-    setLogin({
-      ...login,
-      [name]: value
-    });
-  };
+const Stack = createNativeStackNavigator();
 
+export default function App() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Iniciar Sesión</Text>
-      <TextInput style={styles.input} placeholder="Correo Electrónico" value={login.email} onChangeText={(value) => handleChange('email', value)} />
-      <TextInput style={styles.input} placeholder="Contraseña" value={login.password} onChangeText={(value) => handleChange('password', value)} secureTextEntry />
-      <Button title="Ingresar" onPress={() => {}} />
-    </View>
+    <NavigationContainer>
+      <Stack.Navigator initialRouteName="Login">
+        <Stack.Screen name="Login" component={Login} />
+        <Stack.Screen name="Register" component={Register} />
+      </Stack.Navigator>
+    </NavigationContainer>
   );
-};
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    padding: 20,
-  },
-  title: {
-    fontSize: 24,
-    marginBottom: 20,
-  },
-  input: {
-    width: '100%',
-    height: 40,
-    borderColor: 'gray',
-    borderWidth: 1,
-    marginBottom: 15,
-    paddingHorizontal: 10,
-  },
-});
-export default LoginScreen;
+}
